@@ -1,0 +1,375 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.nav ul{
+    display: flex;
+    gap: 30px;
+    background-color: rgb(255, 242, 242);
+
+    padding: 10px;
+    
+}
+.nav ul li{
+    list-style: none; 
+}
+.nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+.right-nav{
+    padding-left: 1000px;
+}
+.line{
+    border: 1px solid rgb(90, 88, 88);
+}
+.logo{
+    padding-left: 80px;
+    padding-bottom: 20px;
+}
+.main-navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+     display: flex;
+    gap: 30px;
+    padding: 10px 40px 10px 10px;
+    align-items: center;
+    margin: 0;
+}
+.menu ul li{
+     list-style: none;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+}
+.menu ul li input{
+    border: none;
+    font-size: larger;
+}
+.offer{
+    background-color: black;
+    color: white;
+    padding: 3px;
+}
+.under-nav p{
+    text-align: center;
+    font-size: large;
+}
+.under-nav p a{
+    color: rgb(182, 182, 11);
+}
+.fashion {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px 80px;
+}
+.fashion img{
+    width: 30%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.trending h1{
+    padding: 60px;
+    text-align: center;
+}
+.trending img{
+    /* display: flex; */
+    justify-content: space-between;
+    /* gap: 10px; */
+    padding: 40px 40px;
+    height: 400px;
+}
+.trending-images{
+    display: flex;
+}
+.img p{
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+.orange-area{
+    background-color: rgb(252, 214, 145);
+   text-align: center;
+   padding: 20px;
+}
+.customer p{
+    font-size: large;
+}
+.name{
+   font-weight: bold;
+}
+.may-I-like{
+    display: flex;
+}
+.img-2 p{
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+.like{
+    /* display: flex; */
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 100px; */
+    padding: 60px 60px;
+    height: 500px;
+}
+.like h2{
+    text-align: center;
+}
+.news{
+    background-color: rgb(206, 205, 205);
+}
+.news img{
+    /* display: flex; */
+    justify-content: space-between;
+    /* gap: 10px; */
+    padding: 40px 40px;
+    height: 400px;
+}
+.news-images{
+    display: flex;
+}
+.news h2{
+    text-align: center;
+}
+.icn{
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+}
+.icon-pic p{
+    font-size: larger;
+    font-weight: bold;
+}
+.icon-pic img{
+    margin-left: 80px;
+}
+.footer-head{
+    background-color: rgb(25, 20, 20);
+     color: white;
+    padding: 40px 0;
+}
+.Subscribtion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.Subscribtion h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.Subscribtion p{
+    font-size: 16px;
+    color: #ddd;
+}
+.email-footer{
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+.email-footer input{
+    width: 300px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 16px;
+}
+.email-footer button{
+    height: 50px;
+    width: 120px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.footer-head hr{
+    border: 1px solid rgba(255,255,255,0.15);
+    margin: 25px 80px;
+}
+.end-of-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 30px 80px;
+    gap: 40px;
+}
+.last-logo{
+    min-width: 220px;
+}
+.last-logo img{
+      max-width: 180px;
+}
+
+.last-menu{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.last-menu h4{
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.last-menu ul{
+    margin: 0;
+    padding: 0;
+}
+
+.last-menu ul li{
+    list-style: none;
+    color: #ddd;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.copyright hr{
+     border: 1px solid rgba(255,255,255,0.15);
+    margin: 25px 80px;
+}
+.copyright p{
+    text-align: center;
+    color: #ddd;
+    font-size: 14px;
+    margin-top: 50px;
+}
+.catogery{
+    background-color: #F3EAD8;
+}
+.catogery h1{
+    text-align: center;
+    font-size: 32px;
+    margin-top: 20px;
+}
+.catogery p{
+    text-align: center;
+    font-size: 16px;
+    /* margin-top: 20px; */
+}
+.category-page{
+    padding: 60px 80px;
+    background-color: white;
+}
+
+.category-container{
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* LEFT SIDEBAR */
+.filter-sidebar{
+    width: 270px;
+    border: 1px solid #eee;
+    padding: 25px;
+}
+
+.filter-box{
+    margin-bottom: 18px;
+}
+
+.filter-box select{
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #eee;
+    border-radius: 25px;
+    font-size: 16px;
+    color: #555;
+    outline: none;
+    background-color: white;
+}
+
+.price-filter,
+.genres-filter,
+.brand-filter{
+    margin-top: 30px;
+}
+
+.price-filter h3,
+.genres-filter h3,
+.brand-filter h3{
+    font-size: 22px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+.price-filter input[type="range"]{
+    width: 100%;
+    accent-color: red;
+    margin-bottom: 10px;
+}
+
+.price-filter p{
+    font-size: 18px;
+    color: black;
+}
+
+.genres-filter label,
+.brand-filter label{
+    display: block;
+    margin-bottom: 14px;
+    font-size: 17px;
+    color: #444;
+    cursor: pointer;
+}
+
+.genres-filter input,
+.brand-filter input{
+    margin-right: 10px;
+    accent-color: red;
+}
+
+/* RIGHT PRODUCTS */
+.products-area{
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.product-card img{
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.product-card h4{
+    text-align: center;
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.product-card p{
+    text-align: center;
+    font-size: 22px;
+}
+
+.product-card p span{
+    color: #c9a86a;
+    text-decoration: line-through;
+    margin-left: 8px;
+}
+.copyright span{
+    color: rgb(218, 29, 29);
+}
